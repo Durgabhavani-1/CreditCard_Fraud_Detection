@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib>=3.7,<4
+seaborn>=0.12,<1
+jupyterlab>=4,<5
