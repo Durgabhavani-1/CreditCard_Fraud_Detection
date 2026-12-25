@@ -1,11 +1,11 @@
-﻿# FraudShield â€” Credit Card Fraud Detection
+﻿# FraudShield  Credit Card Fraud Detection
 
 An end-to-end machine learning portfolio project that scores anonymized credit card
 transactions, identifies records for review, and presents model performance in a
 Streamlit dashboard. This is an upgrade of
 [CreditCard_Fraud_Detection](https://github.com/Durgabhavani-1/CreditCard_Fraud_Detection).
 
-**Author:** Gopidesi Durga Bhavani Â· B.Tech CSE (AI & ML), VVIT
+**Author:** Gopidesi Durga Bhavani 
 
 **Status:** Application development, local model training and automated testing completed. Public deployment is not required. The original repository
 was cloned at commit `19978ddbca132f7c9aece7a46551decabab715c5`; all five
